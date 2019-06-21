@@ -1,6 +1,6 @@
 Welcome to the decisionMaker-algorithm-proposal wiki!
 
-Things to agree upon, work out, find limits and grey areas:
+Things to agree upon what we want for everybody, work out the details of the how, find limits and grey areas:
 - [Free speech](free-speech)
 - [Dignity & Respect](dignity)
 - [Education](education)
