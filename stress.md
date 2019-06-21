@@ -1,0 +1,1 @@
+Stress We all want a steady future and less worries and pressure in the now, no stress.. but also not leisure.. We all want a feeling of belonging and doing good. We want a job that makes sense. We want to learn, play, develop ourselves. There must be flow, to produce happiness, which includes some meaningfull challenges. Trust me, I´m a game designer/developer.
