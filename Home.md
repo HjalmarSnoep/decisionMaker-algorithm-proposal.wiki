@@ -1,7 +1,7 @@
 Welcome to the decisionMaker-algorithm-proposal wiki!
 
 Things to agree upon, work out, find limits and grey areas:
-- [Free speach](free-speech)
+- [Free speech](free-speech)
 - [Dignity & Respect](dignity)
 - [Education](education)
 - [Freedom of Belief](belief)
