@@ -1,0 +1,1 @@
+We all want food on the table and we need to be responsible with other living things. But living is consuming something else that is alive. This is true for plants, spores, germs, virusses and animals (like humans). We cannot deny our nature, but we can be responsible with this.
